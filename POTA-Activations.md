@@ -63,6 +63,8 @@ Within the Export window, browse to choose your main export file name. Then, cha
 
 ![Screenshot 2024-11-23 at 5 51 51 PM](https://github.com/user-attachments/assets/d26dc9cc-94a5-4bcc-aef6-10698c30bbbe)
 
+Selecting the POTA export type will auto-set the `Column set` to POTA. Do not change this value.
+
 QLog will split each park's contacts into specific files named correctly for import into the pota.app website. For your reference, the main file that you specified will contain all of the exported logs in one combined file, but it is **not** used for uploading into the pota.app website. The individual park files will be created alongside of it and these park specific files should be uploaded to the pota.app website.
 
 # Import park ADIF files into pota.app website
