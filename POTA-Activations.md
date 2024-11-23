@@ -74,7 +74,7 @@ The generated ADIF files are named appropriately so generally no required upload
 
 # Appendix
 ## POTA Hunters
-POTA fields are not required for POTA hunters for pota.app tracking, so it's logging as usual - it is the activators uploading the POTA contacts which assigns credit. Still, you may wish to log the POTA field to note which park(s) you had contacted. POTA can be added as a top level row field (as described above) if hunting is the main objective of your session. Otherwise, the POTA field is available in the Details tab when needed.
+POTA fields are not required for POTA hunters for pota.app tracking, so it's logging as usual as a hunter - it is the activators uploading the POTA contacts which assigns credit. Still, as a hunter you may wish to log the POTA field to note which park(s) you had contacted. POTA can be added as a top level row field (as described above) if hunting is the main objective of your session. Otherwise, the POTA field is available in the Details tab when needed.
 
 ## POTA documentation
 [POTA Activator documentation (pota.app)](https://docs.pota.app/docs/activator.html)
