@@ -59,10 +59,9 @@ The POTA export type takes care of the transformation steps needed. To export yo
 &nbsp;&nbsp;&nbsp;
 ![Screenshot 2024-11-23 at 5 48 22 PM](https://github.com/user-attachments/assets/79e76622-fc6e-4529-ac43-81d75b11170b)
 
-Within the Export window, browse to choose your main export file name. Then, change the export type to "POTA". Click on Export at the bottom to start the export process. 
+Within the Export window, browse to choose your main export file name. Then, change the export type to "POTA". Click on Export at the bottom to start the export process.
 
-![Screenshot 2024-11-23 at 5 51 51 PM](https://github.com/user-attachments/assets/a99ca095-390a-4d4a-9c1e-048c6d21d594)
-
+![Screenshot 2024-11-23 at 5 51 51 PM](https://github.com/user-attachments/assets/d26dc9cc-94a5-4bcc-aef6-10698c30bbbe)
 
 QLog will split each park's contacts into specific files named correctly for import into the pota.app website. For your reference, the main file that you specified will contain all of the exported logs in one combined file, but it is **not** used for uploading into the pota.app website. The individual park files will be created alongside of it and these park specific files should be uploaded to the pota.app website.
 
