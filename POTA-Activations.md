@@ -3,7 +3,8 @@
 
 What follows is an introduction on how to use QLog to [activate a park](https://parksontheair.com/). This is a guideline only - you may wish to customize different aspects of your workflow once QLog becomes familiar to you.
 
-# Station setup - callsign, POTA, State
+# Station Setup
+Some station information is important for POTO -- a few required POTA log fields are defined here. A Station Profile defines which callsign and park number(s) will be logged for your contacts.
 
 # logging field set up - POTA specific field layout
 - POTA field - park to park
