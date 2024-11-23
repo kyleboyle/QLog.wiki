@@ -47,7 +47,7 @@ You may wish to add POTA and My POTA Ref to the log history columns for better v
 ![Screenshot 2024-11-23 at 5 36 22 PM](https://github.com/user-attachments/assets/8f9b56fc-af74-495d-82de-ea70e302cf47)
 
 # Export QSOs to POTA.app compatible ADIF files
-The POTA.app website requires ADIF exports of QSOs to adhere to a variety of requirements. QLog has a POTA specific export type for generating these files for. The details of the requirements can be found on in the pota.app documentation website, but at a high level:
+The POTA.app website upload process requires ADIF exports of QSOs to adhere to a variety of requirements. QLog has a POTA specific export type for generating these files. The details of the requirements can be found on the pota.app documentation website, but at a high level:
 
 - Each park ID requires it's own separate ADIF log file.
 - For park-to-park logs, each remote park ID requires it's own log record.
@@ -67,7 +67,8 @@ QLog will split each park's contacts in specific files named correctly for impor
 
 # Import park ADIF files into pota.app website
 
-The generated ADIF files are named appropriately so generally no required upload fields will need to be manually set by you during the pota.app import process. 
+The generated ADIF files are named appropriately so generally no required upload fields will need to be manually set by you during the pota.app import process. The pota.app website will not be explained here, please refer to the introduction material on the activator documentation website ([there is a video overview](https://docs.pota.app/docs/activator_reference/submitting_logs.html#submitting-logs-to-parks-on-the-air)).
+
 
 # Appendix
 ## POTA Hunters
