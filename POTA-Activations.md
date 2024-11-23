@@ -4,7 +4,11 @@
 What follows is an introduction on how to use QLog to [activate a park](https://parksontheair.com/). This is a guideline only - you may wish to customize different aspects of your workflow once QLog becomes familiar to you.
 
 # Station Setup
-Some station information is important for POTO -- a few required POTA log fields are defined here. A Station Profile defines which callsign and park number(s) will be logged for your contacts.
+The station profile in use during an activation should define which station callsign and park number(s) will be logged for your contacts. Since POTA is typically mobile operation, it is likely that you will have a mobile station profile and a base station profile. As you activate different parks, update the POTA reference in your mobile station profile to the ID for the current park. This field accepts a comma separated list of park IDs if you are doing multiple activations at once (2fer, 3fer, etc). 
+
+If you are a club station rotating through multiple operators during the activation (always exchanging just the club's callsign over the air), update the operator callsign accordingly in the station profile.
+
+If you are activating with a friend and exchanging multiple callsigns over the air (multiple contacts per remote station) you should not log these multiple contacts in the same QLog instance. Your friend should log their own contacts in their own logging program.
 
 # logging field set up - POTA specific field layout
 - POTA field - park to park
