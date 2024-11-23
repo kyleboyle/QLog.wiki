@@ -55,7 +55,8 @@ The POTA.app website upload process requires ADIF exports of QSOs to adhere to a
 
 The POTA export type takes care of the transformation steps needed. To export your POTA logs for upload to the POTA.app website, you may highlight / select all of the QSOs you want to export in the log history window, then right click and choose Export. Alternatively you may activate the Export feature from the Menu (Logbook > Export) and then apply a filter to target your POTA logs.
 
-![Screenshot 2024-11-23 at 5 46 57 PM](https://github.com/user-attachments/assets/da5ea15d-d5de-4402-89b8-f614f0e85a20) 
+![Screenshot 2024-11-23 at 5 46 57 PM](https://github.com/user-attachments/assets/da5ea15d-d5de-4402-89b8-f614f0e85a20)
+&nbsp;&nbsp;&nbsp;
 ![Screenshot 2024-11-23 at 5 48 22 PM](https://github.com/user-attachments/assets/79e76622-fc6e-4529-ac43-81d75b11170b)
 
 Within the Export window, browse to choose your main export file name. Then, change the export type to "POTA". Click on Export at the bottom to start the export process. 
