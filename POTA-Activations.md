@@ -25,11 +25,11 @@ You will be creating a new activity configuration for POTA (or updating an exist
 
 ![Screenshot 2024-11-23 at 5 02 11 PM](https://github.com/user-attachments/assets/c984da98-0ed7-4aff-a2ba-7e0213d3dd51)
 
-Use the Layout UI to pull fields in and out of the field entry rows and the entry details tab. Use the bottom right drop-down to change which UI area you are configuring fields for. For POTA, you really only _need_ to have the POTA field easy to access in the top row for **park to park contacts**. You may also wish to add other fields to the top rows as demonstrated here (comment, name, etc) if this is information you normally exchange. All fields can be accessed in the details tab (if you put them there) but the top rows are easy to Tab to for fast access.
+Use the Layout UI to pull fields in and out of the field entry rows and the entry details tab. Use the bottom right drop-down to change which UI area you are configuring fields for. For POTA, you really only _need_ to have the POTA field easy to access in the top row for **park to park contacts**. You may also wish to add other fields to the top rows as demonstrated here (comment, name, etc) if this is information you normally exchange. All fields can be accessed in the details tab (if you put them there) but the top rows are easy to Tab to for fast data entry.
 
 ![Screenshot 2024-11-23 at 5 02 30 PM](https://github.com/user-attachments/assets/05756e9b-f2ed-47e8-af58-0dea2061469a)
 
-Your mobile station profile can also be assigned to this activity using the Values tab:
+Your mobile station profile can (should) also be assigned to this activity using the Values tab:
 
 ![Screenshot 2024-11-23 at 5 02 35 PM](https://github.com/user-attachments/assets/890db038-e33d-4994-897e-fb249000ba39)
 
@@ -63,7 +63,7 @@ Within the Export window, browse to choose your main export file name. Then, cha
 ![Screenshot 2024-11-23 at 5 51 51 PM](https://github.com/user-attachments/assets/a99ca095-390a-4d4a-9c1e-048c6d21d594)
 
 
-QLog will split each park's contacts in specific files named correctly for import into the pota.app website. For your reference, the main file that you specified will contain all of the exported logs in one combined file, but it is **not** used for uploading into the pota.app website. The individual park files will be created alongside of it and these park specific files should be uploaded to the pota.app website.
+QLog will split each park's contacts into specific files named correctly for import into the pota.app website. For your reference, the main file that you specified will contain all of the exported logs in one combined file, but it is **not** used for uploading into the pota.app website. The individual park files will be created alongside of it and these park specific files should be uploaded to the pota.app website.
 
 # Import park ADIF files into pota.app website
 
@@ -72,7 +72,7 @@ The generated ADIF files are named appropriately so generally no required upload
 
 # Appendix
 ## POTA Hunters
-POTA fields are not required for POTA hunters for the pota.app tracking, so it's logging as normal - it is the activators who are uploading the POTA contacts. Still, you may wish to log the POTA field to note which park(s) you had contacted. POTA can be added as a top level row field (as described above) if hunting is the main objective of your session. Otherwise, the POTA field is available in the Details tab when needed.
+POTA fields are not required for POTA hunters for pota.app tracking, so it's logging as usual - it is the activators uploading the POTA contacts which assigns credit. Still, you may wish to log the POTA field to note which park(s) you had contacted. POTA can be added as a top level row field (as described above) if hunting is the main objective of your session. Otherwise, the POTA field is available in the Details tab when needed.
 
 ## POTA documentation
 [POTA Activator documentation (pota.app)](https://docs.pota.app/docs/activator.html)
