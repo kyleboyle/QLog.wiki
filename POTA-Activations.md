@@ -67,6 +67,9 @@ Selecting the POTA export type will auto-set the `Column set` to POTA. Do not ch
 
 QLog will split each park's contacts into specific files named correctly for import into the pota.app website. For your reference, the main file that you specified will contain all of the exported logs in one combined file, but it is **not** used for uploading into the pota.app website. The individual park files will be created alongside of it and these park specific files should be uploaded to the pota.app website.
 
+For example, if a station with callsign `VE9KZ` activated parks `CA-5166` and `CA-5085` as a 2-fer (the station profile had the POTA field set to `CA-5166,CA-5085`), 2 park files would be generated: `VE9KZ@CA-5166-20241120-2030.adif` and `VE9KZ@CA-5085-20241120-2030.adif`.
+
+
 # Import park ADIF files into pota.app website
 
 The generated ADIF files are named appropriately so generally no required upload fields will need to be manually set by you during the pota.app import process. The pota.app website will not be explained here, please refer to the introduction material on the activator documentation website ([there is a video overview](https://docs.pota.app/docs/activator_reference/submitting_logs.html#submitting-logs-to-parks-on-the-air)).
