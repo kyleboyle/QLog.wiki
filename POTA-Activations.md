@@ -59,7 +59,7 @@ The POTA export type in QLog takes care of the transformation steps needed, allo
 &nbsp;&nbsp;&nbsp;
 ![Screenshot 2024-11-23 at 5 48 22 PM](https://github.com/user-attachments/assets/79e76622-fc6e-4529-ac43-81d75b11170b)
 
-Within the Export window, browse to choose your main export file name. Change the export type to "POTA" and define your log filters if necessary. Click on Export at the bottom to start the export process.
+Within the Export window, use `Browse` to define your main export file name. Change the export type to "POTA" and define your log filters if necessary. Click on Export at the bottom to start the export process.
 
 ![Screenshot 2024-11-23 at 5 51 51 PM](https://github.com/user-attachments/assets/d26dc9cc-94a5-4bcc-aef6-10698c30bbbe)
 
