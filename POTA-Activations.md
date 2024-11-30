@@ -27,13 +27,17 @@ You will be creating a new activity configuration for POTA (or updating an exist
 
 Use the Layout UI to pull fields in and out of the QSO field rows and the details tab. Use the bottom right drop-down to change which UI area you are configuring fields for. For POTA, you really only _need_ to have the POTA field easy to access in the top row for **park to park contacts**. By default, the POTA field is assigned to the Details Columns UI area so you will need to remove it from that section and assign it to a row. You may also wish to add other fields to the top rows as demonstrated here (comment, name, etc) if this is information you normally exchange. All fields can be accessed in the details tab (if you put them there) but the top rows are easy to Tab to for fast data entry.
 
+![Screenshot 2024-11-30 at 12 38 36 PM](https://github.com/user-attachments/assets/fce5fe5b-2cba-49ca-acb1-cee74a11f21f)
+
+![Screenshot 2024-11-30 at 12 38 53 PM](https://github.com/user-attachments/assets/972dbe2e-4c7c-4d4a-b2e2-681f83b07279)
+
 ![Screenshot 2024-11-23 at 5 02 30 PM](https://github.com/user-attachments/assets/05756e9b-f2ed-47e8-af58-0dea2061469a)
 
 Your mobile station profile should also be assigned to this activity using the Values tab:
 
 ![Screenshot 2024-11-23 at 5 02 35 PM](https://github.com/user-attachments/assets/890db038-e33d-4994-897e-fb249000ba39)
 
-This configuration results in a simple field entry area that looks like this:
+The above example configuration results in a simple field entry area that looks like this:
 
 ![Screenshot 2024-11-23 at 5 25 04 PM](https://github.com/user-attachments/assets/189af754-b7e0-483a-bd0d-8cc128a0352f)
 
