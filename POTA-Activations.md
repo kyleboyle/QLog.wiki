@@ -76,8 +76,7 @@ For example, if a station with callsign `VE9KZ` activated parks `CA-5166` and `C
 
 # Import park ADIF files into pota.app website
 
-The exported park specific ADIF files are named appropriately so generally no required upload fields will need to be manually set by you during the pota.app import process. The pota.app website will not be explained here, please refer to the introduction material on the activator documentation website ([there is a video overview](https://docs.pota.app/docs/activator_reference/submitting_logs.html#submitting-logs-to-parks-on-the-air)).
-
+The exported park specific ADIF files are named appropriately so the pota.app import meta data fields should automatically be populated when you upload the files. The pota.app website will not be explained here, please refer to the introduction material on the activator documentation website ([there is a video overview](https://docs.pota.app/docs/activator_reference/submitting_logs.html#submitting-logs-to-parks-on-the-air)). There may be odd cases where you need to manually set what state you were in if the information cannot be inferred.
 
 # Appendix
 ## POTA Hunters
