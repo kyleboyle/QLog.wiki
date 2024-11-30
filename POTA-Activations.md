@@ -53,7 +53,7 @@ The POTA.app website upload process requires ADIF exports of QSOs to adhere to a
 - For park-to-park logs, each remote park ID requires it's own log record.
 - POTA park information must be stored in the ADIF *sig* fields.
 
-The POTA export type in QLog takes care of the transformation steps needed, allowing for easy upload to the pota.app website. To export your POTA logs, you may highlight / select all of the QSOs you want to export in the log history window, then right click and choose Export. Alternatively you may activate the Export feature from the Menu (Logbook > Export) and then apply a filter to target your POTA logs.
+The POTA export type in QLog takes care of the transformation steps needed, allowing for easy upload to the pota.app website. To export your POTA logs, you may highlight / select all of the QSOs you want to export in the log history window, then right click and choose Export. Alternatively you may activate the Export feature from the Menu (Logbook > Export) and apply a filter to target your POTA logs.
 
 ![Screenshot 2024-11-23 at 5 46 57 PM](https://github.com/user-attachments/assets/da5ea15d-d5de-4402-89b8-f614f0e85a20)
 &nbsp;&nbsp;&nbsp;
