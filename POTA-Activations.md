@@ -4,7 +4,7 @@
 What follows is an introduction on how to use QLog to [activate a park](https://parksontheair.com/). This is a guideline only - you may wish to customize different aspects of your workflow once QLog becomes familiar to you.
 
 # Station Setup
-The station profile in use during an activation should define which station callsign and park number(s) will be logged for your contacts. Since POTA is typically a mobile operation, it is likely that you will have a mobile station profile defined separately from your base shack station profile. As you activate different parks, update the POTA reference in your mobile station profile to the ID for the current park. This field accepts a comma separated list of park IDs if you are doing multiple activations at once (2fer, 3fer, etc). 
+The station profile in use during an activation should define which station callsign and park number(s) will be logged for your contacts. Since POTA is typically a mobile operation, it is likely that you will have a mobile station profile defined separately from your base shack station profile. As you activate different parks, update the POTA reference in your mobile station profile to the ID of the current park. This field accepts a comma separated list of park IDs if you are doing multiple activations at once (2fer, 3fer, etc). 
 
 ![Screenshot 2024-11-23 at 4 56 19 PM](https://github.com/user-attachments/assets/e12c752a-0525-4952-84f3-bdc4ab14d712)
 
@@ -13,7 +13,7 @@ If you are a club station rotating through multiple operators during the activat
 If you are activating with a friend and exchanging multiple callsigns over the air (multiple contacts per remote station) you should not log these multiple contacts in the same QLog instance. Your friend should log their own contacts in their own logging program.
 
 # QSO field set up: POTA specific
-The only requirement for logging a contact is to enter in the remote station's callsign. If you need to log a park to park contact, use the POTA field (comma separate list of park IDs can be used if the remote station is activating multiple parks at the same time).
+The only requirement for logging a contact is to enter in the remote station's callsign. If you need to log a park to park contact, use the QSO's POTA field (comma separated list of park IDs can be used if the remote station is activating multiple parks at the same time).
 
 The example below sets up a basic POTA activity configuration.
 
@@ -25,11 +25,11 @@ You will be creating a new activity configuration for POTA (or updating an exist
 
 ![Screenshot 2024-11-23 at 5 02 11 PM](https://github.com/user-attachments/assets/c984da98-0ed7-4aff-a2ba-7e0213d3dd51)
 
-Use the Layout UI to pull fields in and out of the field entry rows and the entry details tab. Use the bottom right drop-down to change which UI area you are configuring fields for. For POTA, you really only _need_ to have the POTA field easy to access in the top row for **park to park contacts**. You may also wish to add other fields to the top rows as demonstrated here (comment, name, etc) if this is information you normally exchange. All fields can be accessed in the details tab (if you put them there) but the top rows are easy to Tab to for fast data entry.
+Use the Layout UI to pull fields in and out of the QSO field rows and the details tab. Use the bottom right drop-down to change which UI area you are configuring fields for. For POTA, you really only _need_ to have the POTA field easy to access in the top row for **park to park contacts**. You may also wish to add other fields to the top rows as demonstrated here (comment, name, etc) if this is information you normally exchange. All fields can be accessed in the details tab (if you put them there) but the top rows are easy to Tab to for fast data entry.
 
 ![Screenshot 2024-11-23 at 5 02 30 PM](https://github.com/user-attachments/assets/05756e9b-f2ed-47e8-af58-0dea2061469a)
 
-Your mobile station profile can (should) also be assigned to this activity using the Values tab:
+Your mobile station profile should also be assigned to this activity using the Values tab:
 
 ![Screenshot 2024-11-23 at 5 02 35 PM](https://github.com/user-attachments/assets/890db038-e33d-4994-897e-fb249000ba39)
 
@@ -53,13 +53,13 @@ The POTA.app website upload process requires ADIF exports of QSOs to adhere to a
 - For park-to-park logs, each remote park ID requires it's own log record.
 - POTA park information must be stored in the ADIF *sig* fields.
 
-The POTA export type takes care of the transformation steps needed. To export your POTA logs for upload to the POTA.app website, you may highlight / select all of the QSOs you want to export in the log history window, then right click and choose Export. Alternatively you may activate the Export feature from the Menu (Logbook > Export) and then apply a filter to target your POTA logs.
+The POTA export type in QLog takes care of the transformation steps needed, allowing for easy upload to the pota.app website. To export your POTA logs, you may highlight / select all of the QSOs you want to export in the log history window, then right click and choose Export. Alternatively you may activate the Export feature from the Menu (Logbook > Export) and then apply a filter to target your POTA logs.
 
 ![Screenshot 2024-11-23 at 5 46 57 PM](https://github.com/user-attachments/assets/da5ea15d-d5de-4402-89b8-f614f0e85a20)
 &nbsp;&nbsp;&nbsp;
 ![Screenshot 2024-11-23 at 5 48 22 PM](https://github.com/user-attachments/assets/79e76622-fc6e-4529-ac43-81d75b11170b)
 
-Within the Export window, browse to choose your main export file name. Then, change the export type to "POTA". Click on Export at the bottom to start the export process.
+Within the Export window, browse to choose your main export file name. Change the export type to "POTA" and define your log filters if necessary. Click on Export at the bottom to start the export process.
 
 ![Screenshot 2024-11-23 at 5 51 51 PM](https://github.com/user-attachments/assets/d26dc9cc-94a5-4bcc-aef6-10698c30bbbe)
 
@@ -72,7 +72,7 @@ For example, if a station with callsign `VE9KZ` activated parks `CA-5166` and `C
 
 # Import park ADIF files into pota.app website
 
-The generated ADIF files are named appropriately so generally no required upload fields will need to be manually set by you during the pota.app import process. The pota.app website will not be explained here, please refer to the introduction material on the activator documentation website ([there is a video overview](https://docs.pota.app/docs/activator_reference/submitting_logs.html#submitting-logs-to-parks-on-the-air)).
+The exported park specific ADIF files are named appropriately so generally no required upload fields will need to be manually set by you during the pota.app import process. The pota.app website will not be explained here, please refer to the introduction material on the activator documentation website ([there is a video overview](https://docs.pota.app/docs/activator_reference/submitting_logs.html#submitting-logs-to-parks-on-the-air)).
 
 
 # Appendix
